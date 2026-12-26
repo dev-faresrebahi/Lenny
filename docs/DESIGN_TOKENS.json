@@ -1,0 +1,48 @@
+﻿{
+  "version": "0.1.0",
+  "colors": {
+    "background": { "primary": "#0A0A0F", "secondary": "#14141C", "elevated": "#1C1C26" },
+    "surface": {
+      "glassLight": "rgba(255,255,255,0.08)",
+      "glassMedium": "rgba(255,255,255,0.12)",
+      "glassStrong": "rgba(255,255,255,0.18)",
+      "content": "#1C1C26"
+    },
+    "text": {
+      "primary": "#FFFFFF",
+      "secondary": "rgba(255,255,255,0.72)",
+      "tertiary": "rgba(255,255,255,0.50)",
+      "inverse": "#0A0A0F"
+    },
+    "accent": {
+      "violet": "#8B5CF6",
+      "violetDeep": "#6D28D9",
+      "blue": "#3B82F6",
+      "blueDeep": "#1D4ED8",
+      "gradientStart": "#8B5CF6",
+      "gradientEnd": "#3B82F6"
+    },
+    "semantic": {
+      "success": "#30D158",
+      "warning": "#FFD60A",
+      "error": "#FF453A",
+      "info": "#64D2FF"
+    }
+  },
+  "typography": {
+    "fontFamily": { "display": "SF Pro Display", "text": "SF Pro Text", "mono": "SF Mono" },
+    "sizes": {
+      "largeTitle": 34, "title": 28, "title2": 22, "headline": 17,
+      "body": 17, "callout": 16, "subheadline": 15, "footnote": 13, "caption": 12
+    },
+    "weights": { "regular": 400, "medium": 500, "semibold": 600, "bold": 700 }
+  },
+  "spacing": { "xs": 4, "sm": 8, "md": 12, "lg": 16, "xl": 20, "2xl": 24, "3xl": 32, "4xl": 40, "5xl": 48, "6xl": 64 },
+  "radius": { "sm": 8, "md": 12, "lg": 16, "card": 24, "pill": 999 },
+  "blur": { "thin": 12, "regular": 20, "thick": 30 },
+  "motion": {
+    "duration": { "fast": 150, "medium": 250, "slow": 400 },
+    "spring": { "damping": 0.8, "stiffness": 200 }
+  },
+  "touch": { "minTarget": 44 }
+}
